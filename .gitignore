@@ -3,6 +3,8 @@ appimagetool
 *.AppImage
 __pycache__/
 *.pyc
+.pytest_cache/
+.venv/
 build/
 dist/
 release/

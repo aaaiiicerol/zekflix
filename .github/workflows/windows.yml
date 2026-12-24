@@ -27,7 +27,7 @@ jobs:
         run: python windows/make_icon.py
 
       - name: Empacotar com PyInstaller
-        run: pyinstaller --noconfirm --windowed --name ZekFlix --icon zekflix.ico --add-data "zekflix.png;." zekflix.py
+        run: pyinstaller --noconfirm --windowed --name ZekFlix --icon zekflix.ico --hidden-import PyQt6.QtMultimedia --hidden-import PyQt6.QtMultimediaWidgets --add-data "zekflix.png;." --add-data "app/ui/styles.qss;app/ui" zekflix.py
 
       - name: Baixar e incluir o mpv
         shell: bash

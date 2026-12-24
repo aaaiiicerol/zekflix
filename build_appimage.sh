@@ -44,7 +44,10 @@ EOF
 echo "==> 3/5 Empacotando com PyInstaller (pode demorar alguns minutos)"
 pyinstaller --noconfirm --windowed --name zekflix \
     --distpath build_tmp/dist --workpath build_tmp/work --specpath build_tmp \
+    --hidden-import PyQt6.QtMultimedia \
+    --hidden-import PyQt6.QtMultimediaWidgets \
     --add-data "$PWD/build_tmp/zekflix.png:." \
+    --add-data "$PWD/app/ui/styles.qss:app/ui" \
     zekflix.py
 
 echo "==> 4/5 Montando o AppDir"

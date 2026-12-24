@@ -8,8 +8,8 @@ REPO="zekflix"
 VERSAO="${1:-v1.0.0}"
 
 # Segurança: não deixa publicar se existir uma chave escrita no código
-if grep -nE 'OMDB_API_KEY *= *"[^"]+"' zekflix.py; then
-    echo "ERRO: há uma chave do OMDb escrita no zekflix.py. Apague-a antes de publicar."
+if grep -rnE 'OMDB_API_KEY *= *"[^"]+"' zekflix.py app/; then
+    echo "ERRO: há uma chave do OMDb escrita no código. Apague-a antes de publicar."
     exit 1
 fi
 

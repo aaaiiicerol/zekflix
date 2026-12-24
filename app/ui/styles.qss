@@ -1,0 +1,458 @@
+/* ZekFlix — Estilo Netflix Moderno */
+QWidget {
+    color: #e5e5e5;
+    font-size: 14px;
+}
+
+QWidget#root, QWidget#content {
+    background: #141414;
+}
+
+QScrollArea {
+    background: transparent;
+    border: none;
+}
+
+/* TopBar */
+QLabel#logo {
+    color: #E50914;
+    font-size: 30px;
+    font-weight: 900;
+    letter-spacing: 5px;
+}
+
+QPushButton#nav {
+    background: transparent;
+    border: none;
+    padding: 8px 14px;
+    color: #b3b3b3;
+    font-weight: 600;
+    font-size: 15px;
+}
+QPushButton#nav:hover {
+    color: #ffffff;
+}
+QPushButton#nav:checked {
+    color: #ffffff;
+    font-weight: 800;
+    border-bottom: 3px solid #E50914;
+}
+
+QFrame#searchBox {
+    background: rgba(255, 255, 255, 14);
+    border: 1px solid rgba(255, 255, 255, 36);
+    border-radius: 19px;
+}
+QFrame#searchBox[focused="true"] {
+    background: rgba(0, 0, 0, 170);
+    border: 1px solid rgba(255, 255, 255, 190);
+}
+QLineEdit#searchInput {
+    background: transparent;
+    border: none;
+    padding: 6px 4px;
+    min-width: 210px;
+    color: #ffffff;
+    font-size: 14px;
+}
+
+QToolButton#iconBtn {
+    background: transparent;
+    border: none;
+    border-radius: 18px;
+    padding: 6px;
+}
+QToolButton#iconBtn:hover {
+    background: rgba(255, 255, 255, 24);
+}
+QToolButton#iconBtn::menu-indicator {
+    image: none;
+}
+
+QToolButton#clearBtn {
+    background: transparent;
+    border: none;
+    border-radius: 10px;
+    padding: 3px;
+}
+QToolButton#clearBtn:hover {
+    background: rgba(255, 255, 255, 28);
+}
+
+/* Seções, títulos e filtros */
+QLabel#row {
+    font-size: 21px;
+    font-weight: 700;
+    color: #f4f4f4;
+}
+QLabel#head {
+    font-size: 28px;
+    font-weight: 800;
+    color: #ffffff;
+}
+QLabel#empty {
+    color: #808080;
+    font-size: 18px;
+}
+QLabel#tag {
+    color: #E50914;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+QLabel#herotitle {
+    font-size: 46px;
+    font-weight: 900;
+    color: #ffffff;
+}
+QLabel#h1 {
+    font-size: 32px;
+    font-weight: 800;
+    color: #ffffff;
+}
+QLabel#sub {
+    color: #c2c2c8;
+    font-size: 15px;
+}
+QLabel#plot {
+    color: #ececef;
+    font-size: 15px;
+    line-height: 1.45;
+}
+QLabel#status {
+    color: #77777f;
+    padding: 5px 56px;
+    font-size: 12px;
+    background: #111113;
+    border-top: 1px solid rgba(255, 255, 255, 10);
+}
+
+/* Botões principais */
+QPushButton#play {
+    background: #ffffff;
+    color: #0d0d0f;
+    border: none;
+    border-radius: 6px;
+    padding: 11px 26px;
+    font-size: 15px;
+    font-weight: 800;
+}
+QPushButton#play:hover {
+    background: #dcdce0;
+}
+QPushButton#info {
+    background: rgba(109, 109, 118, 175);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 24);
+    border-radius: 6px;
+    padding: 11px 22px;
+    font-size: 15px;
+    font-weight: 700;
+}
+QPushButton#info:hover {
+    background: rgba(109, 109, 118, 125);
+}
+
+/* Setas flutuantes de carrossel e Hero */
+QToolButton#rowArrow {
+    background: rgba(16, 16, 18, 175);
+    border: 1px solid rgba(255, 255, 255, 28);
+    border-radius: 20px;
+}
+QToolButton#rowArrow:hover {
+    background: rgba(229, 9, 20, 220);
+    border-color: rgba(255, 255, 255, 90);
+}
+
+QToolButton#heroArrow {
+    background: rgba(0, 0, 0, 110);
+    border: 1px solid rgba(255, 255, 255, 26);
+    border-radius: 18px;
+}
+QToolButton#heroArrow:hover {
+    background: rgba(255, 255, 255, 38);
+}
+
+QPushButton#heroDot {
+    background: rgba(255, 255, 255, 65);
+    border: none;
+    border-radius: 3px;
+}
+QPushButton#heroDot:hover {
+    background: rgba(255, 255, 255, 150);
+}
+QPushButton#heroDot[active="true"] {
+    background: #E50914;
+}
+
+/* Overlay de Detalhes estilo Netflix */
+QFrame#detailCard {
+    background: #18181c;
+    border: 1px solid rgba(255, 255, 255, 28);
+    border-radius: 16px;
+}
+QWidget#detailBody {
+    background: #18181c;
+}
+QFrame#detailDivider {
+    background: rgba(255, 255, 255, 16);
+    border: none;
+}
+QLabel#seasonBadge {
+    color: #d6d6de;
+    background: rgba(255, 255, 255, 16);
+    border: 1px solid rgba(255, 255, 255, 26);
+    border-radius: 7px;
+    padding: 6px 14px;
+    font-weight: 700;
+    font-size: 13px;
+}
+
+QFrame#epCard {
+    background: rgba(255, 255, 255, 8);
+    border: 1px solid rgba(255, 255, 255, 12);
+    border-radius: 10px;
+}
+QFrame#epCard:hover {
+    background: rgba(255, 255, 255, 20);
+    border-color: rgba(255, 255, 255, 45);
+}
+QFrame#epCard[current="true"] {
+    background: rgba(229, 9, 20, 26);
+    border-color: rgba(229, 9, 20, 120);
+}
+QLabel#epNum {
+    color: #9e9ea8;
+    font-size: 20px;
+    font-weight: 700;
+}
+QLabel#epTitle {
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 700;
+}
+QLabel#epSub {
+    color: #9e9ea8;
+    font-size: 13px;
+}
+QLabel#epWatched {
+    color: #46d369;
+    font-size: 12px;
+    font-weight: 700;
+}
+QLabel#epPct {
+    color: #E50914;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+QToolButton#closeOverlay {
+    background: rgba(20, 20, 24, 215);
+    border: 1px solid rgba(255, 255, 255, 46);
+    border-radius: 18px;
+}
+QToolButton#closeOverlay:hover {
+    background: #E50914;
+    border-color: #E50914;
+}
+
+/* Player Embutido estilo Netflix */
+QWidget#playerRoot, QVideoWidget#videoSurface {
+    background: #000000;
+}
+QWidget#playerTopBar {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(0, 0, 0, 235), stop:1 rgba(0, 0, 0, 140));
+}
+QWidget#playerBottomBar {
+    background: qlineargradient(x1:0, y1:0, x2:0, y2:1, stop:0 rgba(0, 0, 0, 150), stop:1 rgba(0, 0, 0, 245));
+}
+QPushButton#playerBackBtn {
+    background: rgba(255, 255, 255, 18);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 32);
+    border-radius: 8px;
+    padding: 7px 16px;
+    font-size: 14px;
+    font-weight: 700;
+}
+QPushButton#playerBackBtn:hover {
+    background: rgba(255, 255, 255, 34);
+}
+QLabel#playerTitle {
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 700;
+}
+QLabel#playerTime {
+    color: #d6d6de;
+    font-size: 13px;
+    font-weight: 600;
+    min-width: 44px;
+}
+QToolButton#playerCtrlBtn {
+    background: transparent;
+    border: none;
+    border-radius: 19px;
+    color: #e5e5eb;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 4px 8px;
+}
+QToolButton#playerCtrlBtn:hover {
+    background: rgba(255, 255, 255, 28);
+}
+
+QSlider#playerSeek::groove:horizontal {
+    height: 6px;
+    background: rgba(255, 255, 255, 55);
+    border-radius: 3px;
+}
+QSlider#playerSeek::sub-page:horizontal {
+    background: #E50914;
+    border-radius: 3px;
+}
+QSlider#playerSeek::handle:horizontal {
+    background: #E50914;
+    border: 2px solid #ffffff;
+    width: 14px;
+    height: 14px;
+    margin: -5px 0;
+    border-radius: 8px;
+}
+
+QSlider#playerVol::groove:horizontal {
+    height: 4px;
+    background: rgba(255, 255, 255, 55);
+    border-radius: 2px;
+}
+QSlider#playerVol::sub-page:horizontal {
+    background: #ffffff;
+    border-radius: 2px;
+}
+QSlider#playerVol::handle:horizontal {
+    background: #ffffff;
+    width: 12px;
+    height: 12px;
+    margin: -4px 0;
+    border-radius: 6px;
+}
+
+/* Comboboxes (Filtros, Ordenação, Temporadas) */
+QComboBox {
+    background: #232329;
+    border: 1px solid rgba(255, 255, 255, 36);
+    border-radius: 8px;
+    padding: 7px 12px;
+    color: #ffffff;
+    min-width: 150px;
+}
+QComboBox:hover, QComboBox:focus {
+    border-color: rgba(255, 255, 255, 160);
+}
+QComboBox::drop-down {
+    subcontrol-origin: padding;
+    subcontrol-position: center right;
+    width: 28px;
+    border: none;
+}
+QComboBox::down-arrow {
+    image: none;
+    width: 0;
+    height: 0;
+    margin-right: 10px;
+    border-left: 5px solid transparent;
+    border-right: 5px solid transparent;
+    border-top: 6px solid #b8b8c0;
+}
+QComboBox QAbstractItemView {
+    background: #1c1c21;
+    color: #e5e5e5;
+    border: 1px solid #3a3a44;
+    selection-background-color: #E50914;
+    selection-color: #ffffff;
+    outline: none;
+    padding: 4px;
+}
+QComboBox QAbstractItemView::item {
+    min-height: 28px;
+    padding: 4px 10px;
+}
+
+/* Menus e Diálogos padrão */
+QMenu {
+    background: #1c1c21;
+    border: 1px solid #383842;
+    border-radius: 8px;
+    padding: 6px 0;
+}
+QMenu::item {
+    padding: 9px 26px;
+    color: #e5e5e5;
+    background: transparent;
+}
+QMenu::item:selected {
+    background: #E50914;
+    color: #ffffff;
+}
+QMenu::separator {
+    height: 1px;
+    background: #32323b;
+    margin: 4px 10px;
+}
+
+QToolTip {
+    background: #1f1f24;
+    color: #e5e5e5;
+    border: 1px solid #3a3a44;
+    padding: 4px 8px;
+}
+
+QMessageBox, QInputDialog {
+    background: #1a1a1f;
+}
+QMessageBox QLabel, QInputDialog QLabel {
+    color: #e5e5e5;
+    font-size: 14px;
+}
+QInputDialog QLineEdit {
+    background: #26262e;
+    border: 1px solid #555562;
+    border-radius: 8px;
+    padding: 8px 10px;
+    min-width: 380px;
+    color: #ffffff;
+}
+QMessageBox QPushButton, QDialogButtonBox QPushButton {
+    background: #282830;
+    color: #ffffff;
+    border: 1px solid #4d4d59;
+    border-radius: 6px;
+    padding: 7px 20px;
+    min-width: 76px;
+}
+QMessageBox QPushButton:hover, QDialogButtonBox QPushButton:hover {
+    border-color: #ffffff;
+}
+QMessageBox QPushButton:default, QDialogButtonBox QPushButton:default {
+    background: #E50914;
+    border-color: #E50914;
+}
+
+/* Scrollbar vertical minimalista */
+QScrollBar:vertical {
+    background: transparent;
+    width: 10px;
+    margin: 2px 0;
+}
+QScrollBar::handle:vertical {
+    background: #3d3d46;
+    border-radius: 5px;
+    min-height: 32px;
+}
+QScrollBar::handle:vertical:hover {
+    background: #585864;
+}
+QScrollBar::add-line, QScrollBar::sub-line {
+    height: 0;
+    width: 0;
+}
